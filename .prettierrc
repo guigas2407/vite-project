@@ -4,7 +4,7 @@
   "printWidth": 80,
   "overrides": [
     {
-      "files": "*.jsx",
+      "files": "*.tsx",
       "options": {
         "printWidth": 200
       }
